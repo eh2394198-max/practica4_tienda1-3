@@ -11,6 +11,14 @@ const routes = [
   },
   // 1. Aquí agregamos la ruta de login
   { path: '/login', component: () => import('@/views/LoginView.vue') }, 
+  
+  // ==========================================
+  // RUTAS NUEVAS: PRÁCTICA 04 (Carrito)
+  // ==========================================
+  { path: '/carrito', component: () => import('@/views/CartView.vue') },
+  { path: '/pedido-exitoso', component: () => import('@/views/PedidoExitoso.vue') },
+  // ==========================================
+
   {
     path: '/admin',
     component: () => import('@/layouts/AdminLayout.vue'),
